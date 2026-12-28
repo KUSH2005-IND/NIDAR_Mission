@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+*.engine
+models/legacy_yolo11n/
+models/yolo26n.onnx
+*.zip
+*.tar.gz
+*.crdownload
+data/eval/
+results/
+.env
+*.pem
+*.key
